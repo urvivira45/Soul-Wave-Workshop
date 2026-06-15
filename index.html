@@ -107,7 +107,7 @@
     .site-header {
       background: var(--wash-cream);
       text-align: center;
-      padding: 2rem 1rem 1.5rem;
+      padding: 1rem 1rem 0.85rem;
     }
 
     .site-header .logo {
@@ -292,6 +292,10 @@
       margin-bottom: 0.75rem;
       color: var(--text);
       text-align: center;
+      min-height: 2.6em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .why-tile p {
@@ -736,8 +740,8 @@
 
     .cta-card {
       background: #fff;
-      border-radius: 20px;
-      padding: 2.25rem 2.5rem;
+      border-radius: 16px;
+      padding: 1.25rem 1.75rem;
       box-shadow: 0 6px 30px rgba(0,0,0,0.07);
       margin-bottom: 1.5rem;
       text-align: left;
@@ -766,13 +770,11 @@
       flex-shrink: 0;
     }
 
-    .cta-groupsize {
-      margin-top: 1.25rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid rgba(0,0,0,0.08);
+    .cta-groupsize-line {
       font-size: 0.98rem;
       color: var(--text);
       font-weight: 500;
+      margin-bottom: 0.55rem;
     }
 
     .cta-note-box {
@@ -1252,7 +1254,7 @@
 
           <!-- Coaster image (click to zoom) -->
           <div class="coaster-thumb">
-            <img src="images/coaster.jpg" alt="Soul Wave punch needle coaster in progress on a hoop" data-zoom />
+            <img src="images/coaster.JPG" alt="Soul Wave punch needle coaster in progress on a hoop" data-zoom />
           </div>
 
           <ul class="format-checks">
@@ -1310,10 +1312,10 @@
           <li>Tables and chairs for everyone</li>
           <li>A confirmed headcount before the session</li>
         </ul>
-        <p class="cta-groupsize">Works best for groups of 10 to 20 people at a time.</p>
       </div>
 
       <div class="cta-note-box">
+        <p class="cta-groupsize-line">Works best for groups of 10 to 20 people at a time.</p>
         <p class="cta-body">We handle everything else from materials to facilitation so your team does not have to worry about a thing.</p>
       </div>
 
